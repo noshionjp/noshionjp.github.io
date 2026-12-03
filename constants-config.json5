@@ -169,10 +169,10 @@
 		excerpt: false,
 		// Font configuration for OG images
 		// Title and footnote can be any google font
-		"title-font-name": "LINE Seed JP",
+		"title-font-name": "Noto Sans JP",
 		"title-font-weight": 500, // Default: 400 (regular)
 		// Footnote font (author, date etc)
-		"footnote-font-name": "LINE Seed JP",
+		"footnote-font-name": "Noto Sans JP",
 		"footnote-font-weight": 700, // Default: 400 (regular)
 	},
 
