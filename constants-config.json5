@@ -41,7 +41,7 @@
 	// Configure how your posts are organized and displayed in lists.
 	"collections-and-listings": {
 		// The slug of the Notion page you want to use as your website's home page.
-		"home-page-slug": "home",
+		"home-page-slug": "About Me",
 		// If true, a section with the 5 most recent posts will be displayed on the home page.
 		"recent-posts-on-home-page": true,
 		// The number of posts to show on each page of a paginated list (e.g., /posts, /tags/mytag).
@@ -126,7 +126,7 @@
 		facebook: "",
 		twitter: "https://x.com/NoshionJP",
 		threads: "",
-		instagram: "",
+		instagram: "https://www.instagram.com/noshionjp/",
     youtube: "https://www.youtube.com/channel/UC7X5VZZthZPRmqsSk0smy7w",
 		mastodon: "",
 		bluesky: "",
