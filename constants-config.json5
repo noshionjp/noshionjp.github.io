@@ -180,7 +180,7 @@
 	comments: {
 		// Giscus is a comments system powered by GitHub Discussions. It's free and open-source. Go here for the process of setting it up: https://giscus.app/
 		giscus: {
-      "data-repo": "noshionjp/noshionjp",
+      "data-repo": "noshionjp/noshionjp.github.io",
 			"data-repo-id": "R_kgDOV4oyfQ",
 			"data-category": "Announcements",
 			"data-category-id": "DIC_kwDOV4oyfc4DLyRB",
